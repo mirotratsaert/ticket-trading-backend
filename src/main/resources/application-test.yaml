@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:tickettrading-test
+    username: sa
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+  h2:
+    console:
+      enabled: false
