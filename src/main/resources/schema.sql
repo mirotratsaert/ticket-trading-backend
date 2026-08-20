@@ -52,7 +52,7 @@ CREATE TABLE IF NOT EXISTS tickets (
     seller_id     BIGINT        NOT NULL,
     buyer_id      BIGINT,
     code          VARCHAR(255)  NOT NULL,
-    sking_price  DECIMAL(10,2) NOT NULL,
+    asking_price  DECIMAL(10,2) NOT NULL,
     verified      BOOLEAN       NOT NULL DEFAULT FALSE,
     status        VARCHAR(20)   NOT NULL DEFAULT 'AVAILABLE',
     CONSTRAINT fk_tickets_event  FOREIGN KEY (event_id)  REFERENCES events (id),
